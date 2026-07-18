@@ -27,7 +27,7 @@ body {
   align-items: center;
   justify-items: center;
   grid-area: header;
-  padding-bottom: 12px;
+  padding: 24px 0px;
 }
 
 .header__title {
@@ -117,9 +117,6 @@ body {
     grid-template-rows: auto auto 1fr auto;
     
   
-  }
-  .header {
-    padding: 20px 0px;
   }
   .header__title {
     font-size: 2rem;
